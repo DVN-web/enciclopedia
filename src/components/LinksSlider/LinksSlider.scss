@@ -1,0 +1,25 @@
+.LinksSlider{
+    margin: 0 auto;
+    height: fit-content;
+    font-family: bubble;
+    img{
+        width: 94.5vw;
+        height: 40.5vw;
+        margin-left: 30px;
+    }
+
+    .swiper-wrapper{
+        display: flex;
+        justify-content: space-between;
+        max-width: 80%;
+        
+    }
+
+
+    .imgSlider{
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+}
+

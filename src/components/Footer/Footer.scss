@@ -1,0 +1,75 @@
+.Footer{
+    padding: 70px 10vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eee;
+    margin: 20px 0 0 0;
+
+    .FooterIn{
+        max-width: 30vw;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+
+        div{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        svg{
+            max-width: 30px;
+            max-height: 30px;
+        }
+
+        a{
+          margin-left: 3px;
+        }
+        
+    }
+}
+
+.fb:hover{
+    fill: #3b5998;
+    a{
+    color: #3b5998;
+    }
+}
+
+.inst:hover{
+  color: linear-gradient(
+    to right,
+    #833ab4,
+    #fd1d1d,
+    #fcb045
+  );
+  background-clip: text; 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    a {
+      background: linear-gradient(
+        to right,
+        #833ab4,
+        #fd1d1d,
+        #fcb045
+      );
+      background-clip: text; 
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+      path {
+        fill: url(#instagram-gradient);
+      }
+}
+
+.mail:hover{
+    fill: #3b5998;
+    a{
+    color: #3b5998;
+    }
+    
+}

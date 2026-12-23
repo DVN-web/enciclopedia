@@ -1,0 +1,35 @@
+.select{
+    width: 70px;
+    height: 30px;
+    font-size: 15px;
+    margin: 0 0 0 20px;
+    background-color: transparent;
+   *{
+        background-color: transparent;
+    }
+
+}
+
+.select::backdrop{
+    background-color: transparent;
+}
+
+.languageForm{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 150px;
+    font-weight: 600;
+
+    label{
+        cursor: pointer;
+        
+    }
+
+
+    input{
+        visibility: hidden;
+        position: absolute;
+        left: -2000px;
+    }
+}

@@ -1,0 +1,50 @@
+.letersList{
+    display: flex;
+    flex-wrap: wrap;
+
+    .link{
+        width: 50px;
+        height: 50px;
+        margin: calc(25px/2);
+        background-color: #eee;
+        border: 1px solid;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.articleLetersList{
+   margin: 0;
+
+    .containreHead{
+        display: flex;
+        justify-content: start;
+        align-items: center;
+
+        .containerLine{
+            height: 1px;
+            width: 100%;
+            border-bottom: 2px dotted;
+            margin-left: 10px;
+        }
+    }
+}
+
+.container{
+    margin: 20px 0;
+    div{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    span{
+        display: none;
+    }
+    
+    a{
+    margin: 20px;
+    font-size: large;
+    }
+}
+
